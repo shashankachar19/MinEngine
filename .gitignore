@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Internal notes and prototype drafts
+context.md
+nec.md
+liquid-glass-button.tsx
+liquid-glass-card.tsx
